@@ -1,2 +1,2 @@
-console.log("Master was here");
+console.log("Master and idea was here");
 console.log("What?")
